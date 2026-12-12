@@ -1,5 +1,7 @@
 # Tick Games
 
-Apple Watch game prototypes for kids, by Rick Hollandsworth. Play them in your browser: open the site, pick a game, and turn the crown by scrolling over the watch or dragging the crown.
+Ten bite-size learning games for a child's Apple Watch, by Gama Studio LLC. Get them on the App Store: https://apps.apple.com/us/app/tick-games/id6828058947
 
-Feedback is welcome.
+- `index.html`: the Tick Games website, with a looping gameplay demo of every game (`demos/`).
+- `prototypes/`: the original browser-playable watch prototypes.
+- `privacy/`, `support/`: the App Store privacy and support pages.
