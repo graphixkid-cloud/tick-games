@@ -1,19 +1,37 @@
-/* Tick Games: shared style for /privacy and /support (draft, Nov 27 2026) */
-:root{ --bg:#05070B; --tile:#1A202E; --edge:rgba(255,255,255,.14); --ink:#F2F4F8; --ink-soft:#8FA0B8; --accent:#7FA9EA; }
-*{ box-sizing:border-box; }
-html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; }
-body{ margin:0; background:var(--bg); color:var(--ink); font-family:'Manrope',system-ui,-apple-system,sans-serif; font-size:17px; line-height:1.6; }
-main{ max-width:65ch; margin:0 auto; padding:48px 20px 64px; }
-a{ color:var(--accent); }
-.wordmark{ font-family:'Baloo 2','Manrope',sans-serif; font-weight:800; font-size:28px; text-decoration:none;
-  background:linear-gradient(90deg,#8CCDEA,#7FA9EA); -webkit-background-clip:text; background-clip:text; color:transparent; }
-h1,h2,h3{ font-family:'Baloo 2','Manrope',sans-serif; line-height:1.2; text-wrap:balance; }
-h1{ font-size:36px; margin:28px 0 4px; }
-h2{ font-size:22px; margin:36px 0 8px; }
-h3{ font-size:18px; margin:24px 0 4px; }
-p,li{ text-wrap:pretty; }
-.updated{ color:var(--ink-soft); margin:0 0 24px; }
-.card{ background:var(--tile); border:1px solid var(--edge); border-radius:16px; padding:18px 20px; margin:20px 0; }
-ul{ padding-left:1.2em; }
-footer{ margin-top:56px; padding-top:20px; border-top:1px solid var(--edge); font-size:13px; color:var(--ink-soft); }
-footer p{ margin:4px 0; }
+/* Tick Games: shared style for /privacy and /support. Matches the homepage (index.html). */
+:root{color-scheme:light;--cream:#F2EEE1;--brown:#382113;--orange:#F28A2E;--blue:#1B74BE;--em:#B84E08;--paper:#FBF8F1}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--brown);font:17px/1.6 Manrope,system-ui,-apple-system,sans-serif}
+a{color:inherit}
+.in{max-width:1200px;margin:0 auto;padding:0 20px}
+/* header (same as homepage) */
+.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:20px;padding:12px max(20px,calc((100vw - 1200px)/2 + 20px));background:rgba(242,238,225,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(56,33,19,.08)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 24px 'Baloo 2',Manrope,sans-serif;line-height:1.1}
+.brand svg{width:40px;height:40px;flex:none;filter:drop-shadow(0 3px 6px rgba(0,0,0,.18))}
+.top nav{display:flex;gap:22px;margin-left:auto;font-weight:700;font-size:16px}
+.top nav a{text-decoration:none;padding:10px 0}.top nav a:hover,.top nav a[aria-current=page]{color:var(--em)}
+.buy{display:inline-flex;align-items:center;gap:12px;background:#111;color:#fff;text-decoration:none;border-radius:16px;padding:12px 14px 12px 20px;font:800 17px Manrope,sans-serif;min-height:52px;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.buy b{background:#fff;color:#111;border-radius:10px;padding:6px 10px;font-size:16px}
+.buy:hover{background:#000}a:focus-visible{outline:3px solid #3BA7E5;outline-offset:3px}
+.buy.sm{font-size:14px;min-height:44px;padding:6px 6px 6px 14px;border-radius:12px;white-space:nowrap}.buy.sm b{font-size:14px;padding:5px 8px;border-radius:8px}
+@media(max-width:720px){.top{flex-wrap:wrap;row-gap:2px;padding-bottom:4px}.top .buy{margin-left:auto}.top nav{order:3;width:100%;margin:0;gap:18px;overflow-x:auto;font-size:15px;white-space:nowrap;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}}
+/* page body */
+main{max-width:68ch;margin:0 auto;padding:48px 20px 72px}
+main a{color:var(--blue);font-weight:700;text-underline-offset:3px}
+h1,h2,h3{font-family:'Baloo 2',Manrope,sans-serif;font-weight:800;line-height:1.1;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(36px,5.5vw,52px);margin:0 0 6px}
+h2{font-size:28px;margin:44px 0 8px}
+h3{font-size:20px;margin:26px 0 4px}
+p,li{text-wrap:pretty}
+.updated{font-weight:600;opacity:.75;margin:0 0 24px}
+.card{background:var(--paper);border:1px solid rgba(56,33,19,.1);border-left:6px solid var(--orange);border-radius:20px;padding:18px 22px;margin:24px 0;box-shadow:0 8px 24px rgba(56,33,19,.08)}
+.card p{margin:0}
+ul{padding-left:1.2em}
+/* footer (same as homepage) */
+footer{background:var(--brown);color:#F2EEE1;padding:48px 0 56px;font-size:16px;line-height:1.55}
+footer .in{display:flex;flex-wrap:wrap;gap:24px 60px}
+footer .brand svg{width:56px;height:56px}
+footer .brand small{display:block;font:600 14px Manrope,sans-serif;opacity:.8}
+footer .fl p{margin:4px 0}footer .fl a{text-underline-offset:3px}footer .fl a:hover{color:#fff}
+footer .fine{opacity:.7;font-size:14px;margin-top:12px}
